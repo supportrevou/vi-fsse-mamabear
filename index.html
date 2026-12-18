@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mamabear virtual internship brief</title>
+<meta name="claude:search" content="Student brief for the RevoU x Mamabear virtual internship, 8 weeks, two working groups that each build a new app: the MamaBear online store with an AI product finder, and the Ops Hub internal operations app. Includes the schedule, scope, sprints, gates, standards, and clickable screen mockups. Soft pink, rose, and brown look based on the MamaBear brand palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Urbanist:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: single reading column of 1080px, sticky top nav, each section marked by a top rule and number. */
+:root{
+  --bg:#FFF7FA; --surface:#FFFFFF; --ink:#3B261B; --muted:#7A5D4E; --line:#F0D4DE;
+  --brown:#6C4735; --gold:#D5557E; --gold-soft:#FACBD8;
+  --a:#B8365F; --a-soft:#FDE4EC; --b:#6C4735; --b-soft:#EFE0D6;
+  --ok:#067647; --warn:#B54708; --bad:#B42318; --info:#1849A9;
+  --font:Urbanist,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --head:Quicksand,Urbanist,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6}
+h1,h2,h3,h4,.brand{font-family:var(--head)}
+h1,h2,h3,h4{text-wrap:balance;line-height:1.2;margin:0}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<style>
+.topnav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:20px;height:52px}
+.brand{font-weight:800;white-space:nowrap;color:var(--brown)}
+.topnav nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.topnav nav a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:700;color:var(--muted);padding:6px 12px;border-radius:999px}
+.topnav nav a:hover{background:var(--gold-soft);color:var(--ink)}
+.hero{padding:56px 0 40px}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.02em;margin:10px 0 16px;max-width:18ch}
+.hero .lead{font-size:19px;max-width:62ch;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:32px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact b{display:block;font-size:30px;font-weight:800;line-height:1.1;color:var(--brown)}
+.fact span{font-size:14px;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;font-size:14px;color:var(--muted)}
+.meta b{color:var(--ink)}
+</style>
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">Mamabear VI brief</div>
+    <nav aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#structure">Two groups</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#track-a">Group A</a>
+      <a href="#track-b">Group B</a>
+      <a href="#mockups">Mockups</a>
+      <a href="#standards">Standards</a>
+      <a href="#risks">Discovery</a>
+      <a href="#next">Before week 1</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">RevoU × Mamabear Indonesia · Fullstack Virtual Internship</div>
+    <h1>Virtual internship brief</h1>
+    <p class="lead">Over 8 weeks you will build a real application for Mamabear Indonesia, a brand that makes and sells products for breastfeeding mothers. You join one of two groups. Group A builds the MamaBear online store with an AI product finder. Group B builds Ops Hub, an internal app for orders, stock, and reports, with an AI assistant for staff. Both groups follow the same schedule, demos, and quality standards.</p>
+    <div class="facts">
+      <div class="fact"><b class="num">8</b><span>weeks, 4 two-week sprints</span></div>
+      <div class="fact"><b class="num">2</b><span>groups, each organizes itself</span></div>
+      <div class="fact"><b class="num">1</b><span>product owner at Mamabear</span></div>
+      <div class="fact"><b class="num">4</b><span>demos to Mamabear, every 2 weeks</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:48px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;gap:16px;align-items:baseline;margin-bottom:24px;flex-wrap:wrap}
+.sec-no{font-size:14px;font-weight:800;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 12px;background:var(--surface)}
+.sec h2{font-size:clamp(26px,3.4vw,34px);font-weight:800;letter-spacing:-.01em}
+.sec h3{font-size:20px;font-weight:800;margin:32px 0 12px}
+.sec h4{font-size:16px;font-weight:800;margin:20px 0 8px}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+.prose ul,.prose ol{margin:8px 0 0;padding-left:22px}
+.prose li{margin:4px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card h3,.card h4{margin:0}
+.card ul,.card ol{margin:0;padding-left:20px}
+.card li{margin:3px 0}
+.tag{display:inline-flex;align-items:center;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;width:fit-content}
+.tag.a{background:var(--a-soft);color:var(--a)}
+.tag.b{background:var(--b-soft);color:var(--b)}
+.tag.n{background:var(--gold-soft);color:var(--brown)}
+.callout{border-left:4px solid var(--gold);background:var(--gold-soft);border-radius:0 12px 12px 0;padding:14px 18px;max-width:78ch;margin-top:20px}
+.callout b{color:var(--brown)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table.t{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+table.t th{text-align:left;font-size:13px;font-weight:800;color:var(--muted);padding:12px 14px;background:var(--gold-soft);border-bottom:1px solid var(--line)}
+table.t td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t tr:last-child td{border-bottom:0}
+.dod{list-style:none;padding:0!important;display:flex;flex-direction:column;gap:6px}
+.dod li{display:flex;gap:10px;align-items:flex-start;margin:0!important}
+.dod li::before{content:"";flex:0 0 16px;height:16px;margin-top:5px;border:2px solid var(--muted);border-radius:4px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:var(--gold-soft);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+</style>
+
+<!-- 1 -->
+<section class="sec" id="summary">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">01</span><h2>Summary</h2></div>
+    <div class="prose">
+      <p>Mamabear is ready to grow with its first two business apps: an online store for shoppers and an internal operations app for staff. You build both from scratch, as self-organized groups, with a RevoU mentor reviewing your work and a Mamabear product owner deciding priorities and accepting the results.</p>
+      <p>You will go through a full product cycle: discovery with the client, design, building in sprints, testing with real users, deployment, and handover.</p>
+    </div>
+    <div class="grid2" style="margin-top:28px">
+      <article class="card" style="border-top:4px solid var(--a)">
+        <span class="tag a">Group A</span>
+        <h3>MamaBear online store</h3>
+        <p>A web store where mothers browse products, add them to a cart, check out, and pay, with an admin area for the Mamabear team. An AI product finder helps shoppers find the right product from what they need, and it keeps every answer to product guidance, with health questions handed to the MamaBear team.</p>
+        <p style="color:var(--muted);font-size:14px">Details in section 04.</p>
+      </article>
+      <article class="card" style="border-top:4px solid var(--b)">
+        <span class="tag b">Group B</span>
+        <h3>Mamabear Ops Hub</h3>
+        <p>An internal web app for Mamabear staff: one list of orders from every sales channel, stock and expiry tracking for finished goods and raw materials, and a dashboard with reports. An AI assistant answers staff questions about orders and stock in everyday language.</p>
+        <p style="color:var(--muted);font-size:14px">Details in section 05.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="sec" id="structure">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">02</span><h2>Two groups, one program</h2></div>
+    <p class="prose" style="margin-bottom:20px">The two groups have the same size of challenge: a new application, three core modules, four sprints, and four gates.</p>
+    <div class="tablewrap">
+      <table class="t">
+        <thead><tr><th style="width:22%"></th><th>Group A · Online store</th><th>Group B · Ops Hub</th></tr></thead>
+        <tbody>
+          <tr><td><b>You build</b></td><td>A new online store with an admin area and an AI product finder</td><td>A new internal operations app: orders, stock, reports</td></tr>
+          <tr><td><b>Core modules</b></td><td>Catalog and admin, Cart and checkout, AI product finder</td><td>Order hub, Stock and warehouse, Dashboard and AI assistant</td></tr>
+          <tr><td><b>Team set-up</b></td><td colspan="2">Each group decides for itself how to form teams, split the modules, and share the work.</td></tr>
+          <tr><td><b>Users</b></td><td>Mothers shopping online, and Mamabear admins</td><td>Sales admins, warehouse staff, owner and managers at Mamabear</td></tr>
+          <tr><td><b>Data</b></td><td>A sample product catalog first, then real product data from Mamabear</td><td>Sample data first, then anonymized real data from Mamabear</td></tr>
+          <tr><td><b>AI</b></td><td>Required for the product finder, through OpenRouter, with a medical guardrail</td><td>Required for the staff assistant, through OpenRouter, with confirmation before any change. AI coding assistants are welcome.</td></tr>
+          <tr><td><b>Sprints and gates</b></td><td colspan="2">The same four two-week sprints and four gates for both groups: design approved (week 1), full v1 demo (week 5), pilot passes UAT (week 7), handover (week 8).</td></tr>
+          <tr><td><b>Repository</b></td><td colspan="2">Each group works in a new repository. The mentor confirms the stack in week 1.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>What is shared</h3>
+    <div class="grid3">
+      <div class="card"><h4>Product owner</h4><p>One person at Mamabear sets priorities and accepts the results for both groups.</p></div>
+      <div class="card"><h4>Demo calendar</h4><p>Joint demos to Mamabear at the end of weeks 2, 4, 6, and 8. Each group presents in turn within one session.</p></div>
+      <div class="card"><h4>Quality standards</h4><p>The same code review, automated tests, documentation, and data protection rules. Details are in <a href="#standards">Standards</a>.</p></div>
+    </div>
+    <div class="card" style="margin-top:16px;border-top:4px solid var(--gold,#D5557E)"><h4>Shared resource folder</h4>
+      <p>Both groups work from the same Google Drive folder from day one. It holds Mamabear's brand identity, visual assets, product catalog, datasets, and other informational content.</p>
+      <p><a href="https://drive.google.com/drive/u/0/folders/1CNB_KiPOQpEzu1kGCnJukyH51hY7GcJW">Open the Mamabear resource folder on Google Drive</a></p></div>
+  </div>
+</section>
+
+<style>
+.gantt{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;overflow-x:auto}
+.g{display:grid;grid-template-columns:132px repeat(8,minmax(78px,1fr));gap:6px 4px;min-width:780px;align-items:center}
+.g .h{font-size:12px;font-weight:800;color:var(--muted);text-align:center;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.g .l{font-size:13px;font-weight:800;padding-right:8px}
+.g .l small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.bar{border-radius:8px;padding:8px 10px;font-size:13px;font-weight:700;line-height:1.3;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.bar small{font-weight:600;opacity:.85;font-size:12px}
+.bar.a{background:var(--a-soft);color:var(--a);border:1px solid var(--a)}
+.bar.b{background:var(--b-soft);color:var(--b);border:1px solid var(--b)}
+.mk{justify-self:center;font-size:12px;font-weight:800;text-align:center;line-height:1.25;padding:4px 6px;border-radius:8px;border:1px dashed var(--muted);color:var(--ink);background:var(--bg)}
+.mk::before{content:"◆ ";color:var(--gold)}
+.mk.a{border-color:var(--a)}
+.mk.b{border-color:var(--b)}
+.demo{justify-self:center;font-size:12px;font-weight:800;background:var(--gold);color:#000;border-radius:999px;padding:3px 12px}
+.sep{grid-column:1/-1;height:1px;background:var(--line);margin:6px 0}
+</style>
+<!-- 3 -->
+<section class="sec" id="schedule">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">03</span><h2>8-week schedule</h2></div>
+    <div class="prose"><p>Both groups follow the same sprints and the same four gates. At each gate the product owner decides whether your group can move on. Joint demos land at the end of each sprint.</p></div>
+    <div class="gantt" style="margin-top:20px" role="group" aria-label="Schedule for groups A and B">
+      <div class="g">
+        <div></div>
+        <div class="h">Wk 1</div><div class="h">Wk 2</div><div class="h">Wk 3</div><div class="h">Wk 4</div><div class="h">Wk 5</div><div class="h">Wk 6</div><div class="h">Wk 7</div><div class="h">Wk 8</div>
+
+        <div class="l">Shared<small>demo to Mamabear</small></div>
+        <div></div><div><span class="demo">Demo 1</span></div><div></div><div><span class="demo">Demo 2</span></div><div></div><div><span class="demo">Demo 3</span></div><div></div><div><span class="demo">Demo 4</span></div>
+
+        <div class="sep"></div>
+
+        <div class="l" style="color:var(--a)">Group A<small>sprints</small></div>
+        <div class="bar a" style="grid-column:2/4">Sprint 1<small>Discovery and shared foundation</small></div>
+        <div class="bar a" style="grid-column:4/6">Sprint 2<small>Build the v1 modules</small></div>
+        <div class="bar a" style="grid-column:6/8">Sprint 3<small>Complete v1, start the pilot</small></div>
+        <div class="bar a" style="grid-column:8/10">Sprint 4<small>Pilot, deployment, handover</small></div>
+
+        <div class="l" style="color:var(--b)">Group B<small>sprints</small></div>
+        <div class="bar b" style="grid-column:2/4">Sprint 1<small>Discovery and shared foundation</small></div>
+        <div class="bar b" style="grid-column:4/6">Sprint 2<small>Build the v1 modules</small></div>
+        <div class="bar b" style="grid-column:6/8">Sprint 3<small>Complete v1, start the pilot</small></div>
+        <div class="bar b" style="grid-column:8/10">Sprint 4<small>Pilot, handover, maintenance</small></div>
+
+        <div class="sep"></div>
+
+        <div class="l">Gates<small>product owner approval</small></div>
+        <div class="mk">Design approved</div>
+        <div></div><div></div><div></div>
+        <div class="mk">Full v1 demo</div>
+        <div></div>
+        <div class="mk">Pilot passes UAT</div>
+        <div class="mk">Handover</div>
+      </div>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:10px">Phases inside the sprints: discovery in week 1, build in weeks 2 to 5, pilot in weeks 6 and 7, handover in week 8.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="sec" id="track-a">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">04</span><h2>Group A brief: MamaBear online store</h2></div>
+    <div class="prose">
+      <p>MamaBear sells products for mothers during pregnancy, birth preparation, breastfeeding, and postpartum care. Your group builds its first online store from scratch: a storefront, a cart and checkout, an admin area, and an AI product finder that helps shoppers describe what they need in their own words.</p>
+    </div>
+
+    <h3>Goals and success indicators</h3>
+    <div class="tablewrap">
+      <table class="t">
+        <thead><tr><th>Goal</th><th>Indicator</th><th>How it is measured</th></tr></thead>
+        <tbody>
+          <tr><td>Store works end to end</td><td>A shopper can register, browse, add to cart, check out, and pay in sandbox mode</td><td>Scripted test run at the week 5 demo and again at UAT</td></tr>
+          <tr><td>Products are easy to find</td><td>The AI finder returns products from the real catalog for needs described in everyday language</td><td>Evaluation with realistic inputs in Sprint 3</td></tr>
+          <tr><td>Safe by design</td><td>Medical needs are declined and sent to MamaBear's WhatsApp, consistently</td><td>At least 5 different sentences in Sprint 2, ambiguous cases in Sprint 3</td></tr>
+          <tr><td>Admin can run the store</td><td>Products, discounts, and order status are managed independently by Mamabear admins</td><td>UAT with Mamabear staff</td></tr>
+          <tr><td>Live in production</td><td>Backend and frontend run in production and the full flow works</td><td>Health check and end-to-end test in week 8</td></tr>
+          <tr><td>Interns grow</td><td>Each intern ships a feature that passes code review</td><td>Review notes and shipped features</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:8px">Target numbers for each indicator are agreed with Mamabear in week 1.</p>
+
+    <h3>Scope</h3>
+    <div class="grid3">
+      <div class="card" style="border-top:4px solid var(--a)">
+        <span class="tag a">Module 1</span><h4>Catalog and admin</h4>
+        <ul><li>Register, log in, email verification, password reset</li><li>Products with variants, each with its own price, image, and stock</li><li>Search, listing, and product detail</li><li>Admin tools for products and discounts</li></ul>
+      </div>
+      <div class="card" style="border-top:4px solid var(--a)">
+        <span class="tag a">Module 2</span><h4>Cart and checkout</h4>
+        <ul><li>Cart with promo codes and free shipping progress</li><li>Saved addresses</li><li>Shipping cost from package weight</li><li>Checkout, sandbox payment, order history and status</li></ul>
+      </div>
+      <div class="card" style="border-top:4px solid var(--a)">
+        <span class="tag a">Module 3</span><h4>AI product finder</h4>
+        <ul><li>Shoppers describe a need in their own words</li><li>Your group picks the form: chat, smart search, quiz, or other</li><li>Answers come from real catalog data</li><li>Every interaction is logged</li></ul>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h4>Shared foundation, first sprint</h4><p>Project setup, database, app layout with MamaBear brand assets, automated test runs, and a first deployment pipeline. Every module depends on this part.</p></div>
+      <div class="card"><h4>Rules for the AI finder, whatever its form</h4>
+        <ul>
+          <li>AI is the core of the solution, so the finder understands everyday language.</li>
+          <li>It stays with product guidance. Needs that look medical are handed over politely to MamaBear's WhatsApp, where the team can help.</li>
+          <li>Answers are grounded in real product data, drawn from the catalog.</li>
+          <li>Product facts such as ingredients, serving suggestions, and allergen notes are quoted from the catalog text and never reworded into health advice.</li>
+          <li>Every interaction is logged for audit and evaluation.</li>
+        </ul></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h4>Phase 2, after v1 is stable</h4><ul><li>Product reviews and ratings</li><li>Wishlist</li><li>Loyalty rewards</li><li>Live courier tracking</li></ul></div>
+      <div class="card"><h4>The problem the AI finder solves</h4><p>Shoppers want to find products that fit their specific needs, such as a breastfeeding situation, a complaint, or a taste or form preference, even when they know what they need but not the product name.</p></div>
+    </div>
+    <div class="callout"><b>Outside this program:</b> the focus stays on a web store for shoppers, MamaBear's own channel, and product guidance. Native mobile apps, agent or reseller features, marketplace listings, and health data or medical advice belong to other programs and teams.</div>
+
+    <h3>Four sprints</h3>
+    <div class="grid2">
+      <article class="card" style="border-top:4px solid var(--a)">
+        <div><span class="tag a">Sprint 1 · weeks 1–2</span><span class="tag n" style="margin-left:6px">Phase: Discovery</span></div>
+        <h4>Discovery and shared foundation</h4>
+        <p>Week 1 is discovery with the product owner. The shared foundation is built in parallel, and your group organizes itself and starts its first module work in week 2.</p>
+        <ul><li>Discovery meeting: how shoppers find and buy products, the product catalog and categories, shipping and payment rules.</li><li>Lock the v1 scope, agree the screen designs, and agree the target for each success indicator.</li><li>Build the shared foundation: project setup, database, app layout with MamaBear brand assets, automated test runs, and a first deployment pipeline.</li><li>The mentor confirms the technology stack in week 1.</li></ul>
+        <h4>Gate</h4>
+        <p>End of week 1: design approved and v1 scope locked.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>Design approved and v1 scope locked by the product owner.</li><li>Targets for the success indicators agreed.</li><li>The shared foundation runs locally and in a test environment.</li><li>The group has agreed how it organizes itself, has a backlog, and has started its first module work.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--a)">
+        <div><span class="tag a">Sprint 2 · weeks 3–4</span><span class="tag n" style="margin-left:6px">Phase: Build</span></div>
+        <h4>Build the v1 modules</h4>
+        <p>Your group builds the three modules on the shared foundation, using the product catalog.</p>
+        <ul><li>Catalog and admin: register, log in, verify email, reset password, product catalog with categories and variants, search, product detail, admin tools for products and discounts.</li><li>Cart and checkout: add, change, and remove items, promo codes, free shipping progress, saved addresses, shipping cost from package weight, checkout, and order history.</li><li>AI product finder: your group picks the form (chat, smart search, recommendation quiz, or another), writes a design note, designs the data schema, and connects to an AI model through OpenRouter.</li><li>Automated tests for cart totals, shipping cost, and the medical guardrail.</li></ul>
+        <h4>Gate</h4>
+        <p>This sprint closes with Joint demo 2 at the end of week 4.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>The group shows each core flow working end to end on the product catalog.</li><li>The AI finder uses an AI model and answers only from real catalog data.</li><li>The medical guardrail is tested with at least 5 different sentences and always points to MamaBear's WhatsApp.</li><li>Every change has passed mentor code review.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--a)">
+        <div><span class="tag a">Sprint 3 · weeks 5–6</span><span class="tag n" style="margin-left:6px">Phase: Build, then Pilot</span></div>
+        <h4>Complete v1 and start the pilot</h4>
+        <p>Week 5 finishes the build and closes with the full v1 demo. Week 6 starts the pilot with Mamabear staff and test shoppers.</p>
+        <ul><li>Finish payment in sandbox mode, order status updates in the admin area, and the remaining catalog and admin features.</li><li>Evaluate the AI finder with realistic input, including everyday language and inexact product names, then fix the two most impactful weaknesses.</li><li>Test the guardrail with ambiguous cases, for example a dosage question versus a question about how to serve a product.</li><li>Add loading indicators and basic error handling, then start UAT.</li></ul>
+        <h4>Gate</h4>
+        <p>Week 5: full v1 demo approved by the product owner.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>A shopper can register, browse, add to cart, check out, and pay in sandbox mode.</li><li>Every AI interaction is stored and traceable, and the guardrail stays consistent on ambiguous cases.</li><li>The pilot has started and the first findings are logged and prioritized.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--a)">
+        <div><span class="tag a">Sprint 4 · weeks 7–8</span><span class="tag n" style="margin-left:6px">Phase: Pilot, then Handover</span></div>
+        <h4>Pilot, deployment, and handover</h4>
+        <p>Week 7 closes the pilot. Week 8 hands the store over so Mamabear can run it independently.</p>
+        <ul><li>Fix remaining UAT findings and verify the full shopping flow, including the medical escalation, in production.</li><li>Write the backend and frontend READMEs, the AI feature document (problem, architecture, guardrail, how to refresh product data, known limitations), and a maintenance guide.</li><li>Keep the API collection (Bruno or Postman) and the environment variable example up to date.</li><li>Deploy to production with the environment variables set on the hosting platform with secrets kept in environment variables.</li></ul>
+        <h4>Gate</h4>
+        <p>Week 7: pilot passes UAT. Week 8: handover accepted.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>The pilot passes UAT and the success indicators are measured.</li><li>Backend and frontend run in production and the health check responds normally.</li><li>Documentation is complete and accepted, and all secrets live in environment variables.</li><li>Each intern has shipped at least one feature that passed code review.</li></ul>
+      </article>
+    </div>
+
+    <h3>Resources and supporting documents</h3>
+    <div class="grid2">
+      <div class="card"><h4>Product catalog</h4><p>An Excel file (in Indonesian) with 5 products and 14 variants: AlmonMix (7 flavors), ZoyaMix, Teh Pelancar ASI (2 flavors), Kukis Almond Oat (3 flavors), and ASI Booster 30 capsules. Each product has a description with ingredients, serving suggestions, and BPOM and Halal information, a base price and a discount price, and image file names. The image files themselves are in the shared resource folder.</p></div>
+      <div class="card"><h4>Brand identity and AI cost</h4><p>Brand identity, logos, and visual assets are in the <a href="https://drive.google.com/drive/u/0/folders/1CNB_KiPOQpEzu1kGCnJukyH51hY7GcJW">shared resource folder</a>. OpenRouter offers free models (suffix <code>:free</code>) for chat and embeddings, enough for development and demos. Paid models are optional and paid by you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="sec" id="track-b">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">05</span><h2>Group B brief: Mamabear Ops Hub</h2></div>
+    <div class="prose">
+      <p>Ops Hub brings together three jobs that Mamabear can run more smoothly with one shared system: recording orders from several channels, controlling stock of finished goods and raw materials, and sales reporting. Your group builds it from scratch and decides how to share the work.</p>
+    </div>
+
+    <h3>Problem to solve</h3>
+    <div class="grid2">
+      <div class="card"><h4>One home for orders</h4><p>Orders arrive from marketplaces, WhatsApp, and direct sales, and come together in one list.</p></div>
+      <div class="card"><h4>Clear stock and expiry</h4><p>Stock levels and expiry dates are visible early, with alerts. For food products, batch-level tracing matters.</p></div>
+      <div class="card"><h4>Reports in one view</h4><p>Sales by channel and margin by product come together in one view, instead of several sources.</p></div>
+      <div class="card"><h4>A tool made for Mamabear</h4><p>A tool shaped around how Mamabear works fits better than generic vendor software, and it stays affordable at this scale.</p></div>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:8px">These needs are working assumptions. You confirm them with Mamabear in week 1.</p>
+
+    <h3>Goals and success indicators</h3>
+    <div class="tablewrap">
+      <table class="t">
+        <thead><tr><th>Goal</th><th>Indicator</th><th>How it is measured</th></tr></thead>
+        <tbody>
+          <tr><td>v1 used daily</td><td>All new orders are recorded in Ops Hub during the pilot</td><td>Orders in the system compared with Mamabear's records</td></tr>
+          <tr><td>Faster daily recaps</td><td>Time spent on daily order and stock recaps drops from the baseline</td><td>Working time measured in week 1 and at the end of the pilot</td></tr>
+          <tr><td>More accurate stock</td><td>The gap between system stock and physical stock shrinks</td><td>Stock-take results during the pilot</td></tr>
+          <tr><td>Ask in everyday language</td><td>The AI assistant answers questions about orders and stock from Mamabear's real data</td><td>Evaluation with realistic questions in Sprint 3</td></tr>
+          <tr><td>Safe by design</td><td>AI suggestions never change data until staff confirm, and every interaction is logged</td><td>At least 5 different requests in Sprint 2, ambiguous cases in Sprint 3</td></tr>
+          <tr><td>Mamabear team is self-sufficient</td><td>Admins operate the system independently</td><td>Training completed and documentation accepted</td></tr>
+          <tr><td>Interns grow</td><td>Each intern ships a feature that passes code review</td><td>Review notes and shipped features</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:8px">Target numbers for each indicator are agreed with Mamabear in week 1, once the baseline is known.</p>
+
+    <h3>Scope</h3>
+    <div class="grid3">
+      <div class="card" style="border-top:4px solid var(--b)">
+        <span class="tag b">Module 1</span><h4>Order hub</h4>
+        <ul><li>Import marketplace order files</li><li>Quick entry for WhatsApp and direct sales</li><li>Order status and filters</li><li>Bulk shipping label printing</li></ul>
+      </div>
+      <div class="card" style="border-top:4px solid var(--b)">
+        <span class="tag b">Module 2</span><h4>Stock and warehouse</h4>
+        <ul><li>Finished goods and raw material stock</li><li>Minimum stock with alerts</li><li>Expiry dates per batch</li><li>Stock-take recording</li></ul>
+      </div>
+      <div class="card" style="border-top:4px solid var(--b)">
+        <span class="tag b">Module 3</span><h4>Dashboard and AI assistant</h4>
+        <ul><li>Daily summary and attention list</li><li>Sales by channel, margin per product, and report export</li><li>Staff ask about orders and stock in their own words</li><li>The group picks the form: chat, smart search, command bar, or other</li></ul>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h4>Shared foundation, first week</h4><p>Accounts and role-based access (owner, sales admin, warehouse staff, finance staff), basic activity log, database, and app layout. Every module depends on this part.</p></div>
+      <div class="card"><h4>Rules for the AI assistant, whatever its form</h4>
+        <ul>
+          <li>AI is the core of the solution, so staff can ask in everyday language.</li>
+          <li>It reads and suggests. Any change to orders or stock happens only after a staff member confirms.</li>
+          <li>Answers are drawn from Mamabear's own order and stock data.</li>
+          <li>Every interaction is logged for audit and evaluation.</li>
+        </ul></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h4>Phase 2, after v1 is stable</h4><ul><li>Production and batches: records, QC, complaint tracing</li><li>Purchasing and suppliers</li><li>Customer service inbox</li><li>Compliance document expiry tracker</li><li>Direct marketplace API integration</li></ul></div>
+      <div class="card"><h4>The problem the AI assistant solves</h4><p>Staff spend time searching across orders, stock, and reports to answer everyday questions, such as which batches expire soon or which orders are waiting. The assistant gives the answer in seconds and can draft an order from a customer's WhatsApp message for staff to confirm.</p></div>
+    </div>
+    <div class="callout"><b>Outside this program:</b> the focus stays on internal operations. Consumer or agent apps, health data, online payments, and accounting or tax integration belong to other programs and teams.</div>
+
+    <h3>Four sprints</h3>
+    <div class="grid2">
+      <article class="card" style="border-top:4px solid var(--b)">
+        <div><span class="tag b">Sprint 1 · weeks 1–2</span><span class="tag n" style="margin-left:6px">Phase: Discovery</span></div>
+        <h4>Discovery and shared foundation</h4>
+        <p>Week 1 is discovery with the product owner. The shared foundation is built in parallel, and your group organizes itself and starts its first module work in week 2.</p>
+        <ul><li>Discovery meeting, validate workflows, and measure the baseline for the success indicators.</li><li>Lock the v1 scope and agree the design.</li><li>Build the shared foundation: accounts and role-based access (owner, sales admin, warehouse staff, finance staff), basic activity log, database, and app layout.</li><li>Agree what the AI assistant may read and the form it takes.</li><li>The mentor confirms the technology stack in week 1.</li></ul>
+        <h4>Gate</h4>
+        <p>End of week 1: design approved and v1 scope locked.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>Design approved and v1 scope locked by the product owner.</li><li>Baseline for each success indicator measured.</li><li>The form of the AI assistant and its data access are agreed.</li><li>Role-based login works on the shared foundation.</li><li>The group has agreed how it organizes itself, has a backlog, and has started its first module work.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--b)">
+        <div><span class="tag b">Sprint 2 · weeks 3–4</span><span class="tag n" style="margin-left:6px">Phase: Build</span></div>
+        <h4>Build the v1 modules</h4>
+        <p>Your group builds the three modules on the shared foundation, using sample data until real data is anonymized and ready.</p>
+        <ul><li>Order hub: import marketplace order files, quick entry for WhatsApp and direct sales, order status and filters.</li><li>Stock and warehouse: finished goods and raw material stock, minimum stock with alerts, expiry dates per batch.</li><li>Dashboard: daily summary and attention list, sales by channel.</li><li>AI assistant: the group writes a design note, designs the data it may read, connects to an AI model through OpenRouter, and answers everyday questions about orders and stock from real data.</li><li>Automated tests for stock calculation, order status logic, and the confirmation rule.</li></ul>
+        <h4>Gate</h4>
+        <p>This sprint closes with Joint demo 2 at the end of week 4.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>The group shows each core flow working end to end on sample data.</li><li>Stock calculation and order status logic have automated tests.</li><li>The AI assistant uses an AI model and answers only from Mamabear's own order and stock data.</li><li>AI suggestions never change data until staff confirm, tested with at least 5 different requests.</li><li>Every change has passed mentor code review.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--b)">
+        <div><span class="tag b">Sprint 3 · weeks 5–6</span><span class="tag n" style="margin-left:6px">Phase: Build, then Pilot</span></div>
+        <h4>Complete v1 and start the pilot</h4>
+        <p>Week 5 finishes the build and closes with the full v1 demo. Week 6 starts the pilot with Mamabear staff.</p>
+        <ul><li>Finish the remaining features: bulk shipping label printing, stock-take recording, report export, and margin per product from the cost prices in the dataset.</li><li>Evaluate the AI assistant with realistic questions, including everyday language and inexact product names, then fix the two most impactful weaknesses.</li><li>Test the confirmation rule with ambiguous requests, for example a question versus an instruction to change stock.</li><li>Prepare anonymized real data for the pilot.</li><li>Start UAT with Mamabear staff and daily use at a gentle pace.</li><li>Fix findings as they appear.</li></ul>
+        <h4>Gate</h4>
+        <p>Week 5: full v1 demo approved by the product owner.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>All three modules are complete and shown in the full v1 demo.</li><li>Every AI interaction is stored and traceable, and the confirmation rule stays consistent on ambiguous cases.</li><li>The pilot has started with anonymized real data.</li><li>Findings from the first week of UAT are logged and prioritized.</li></ul>
+      </article>
+      <article class="card" style="border-top:4px solid var(--b)">
+        <div><span class="tag b">Sprint 4 · weeks 7–8</span><span class="tag n" style="margin-left:6px">Phase: Pilot, then Handover</span></div>
+        <h4>Pilot, handover, and maintenance</h4>
+        <p>Week 7 closes the pilot. Week 8 hands the system over so Mamabear can run it independently.</p>
+        <ul><li>Fix remaining UAT findings and confirm that all new orders are recorded in Ops Hub.</li><li>Train Mamabear admins and deliver user and technical documentation.</li><li>Deploy to production with scheduled database backups and credentials kept in environment variables.</li><li>Write the AI assistant document (problem, architecture, data access rules, how to refresh data, known limitations) and a maintenance guide for the Mamabear team.</li></ul>
+        <h4>Gate</h4>
+        <p>Week 7: pilot passes UAT. Week 8: handover accepted.</p>
+        <h4>Definition of done</h4>
+        <ul class="dod"><li>The pilot passes UAT and the success indicators are measured against the baseline.</li><li>Mamabear admins complete training and operate the system independently.</li><li>Documentation is accepted and the system is live in production.</li><li>Each intern has shipped at least one feature that passed code review.</li></ul>
+      </article>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:10px">Features that need more time move to phase 2.</p>
+
+    <h3>Resources and supporting documents</h3>
+    <div class="grid2">
+      <div class="card"><h4>Ops Hub dataset</h4><p>An Excel workbook (column names in Indonesian) with 19 products, 30 orders from 23 Nov to 7 Dec 2026 across Shopee, Tokopedia, TikTok Shop, WhatsApp, and in-person sales, 44 order items, 17 stock batches, 20 raw materials and packaging items, 12 stock-take records, 6 sample users, and a sample marketplace export. Customer names are anonymized.</p><p>Brand identity, visual assets, and other informational content are in the <a href="https://drive.google.com/drive/u/0/folders/1CNB_KiPOQpEzu1kGCnJukyH51hY7GcJW">shared resource folder</a>.</p></div>
+      <div class="card"><h4>Real data and AI cost</h4><p>Real order and stock data from Mamabear arrives in anonymized form after the NDA is signed. Until then, build and test on the sample data. OpenRouter offers free models (suffix <code>:free</code>) for chat and embeddings, enough for development and demos. Paid models are optional and paid by you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 mockup -->
+<style>
+.mkwrap{display:flex;flex-direction:column;gap:12px}
+.frame{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.frame-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.frame-bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
+.frame-bar span{margin-left:8px;font-weight:700}
+.frame-body{overflow-x:auto}
+/* mockup screens use a fixed palette so they look the same in light and dark themes */
+.m-app{display:flex;min-width:900px;min-height:560px;background:#FDEEF3;color:#6C4735;font-family:Urbanist,sans-serif;font-size:14px;line-height:1.45}
+.m-side{width:208px;flex:0 0 208px;background:#fff;padding:20px 12px;display:flex;flex-direction:column;gap:18px}
+.m-app h3,.m-app h4,.st-app h3,.st-app h4,.st-app .st-logo,.st-hero b,.m-logo{font-family:Quicksand,Urbanist,sans-serif}
+.m-logo{font-size:18px;font-weight:800;padding:0 8px;line-height:1.2}
+.m-logo small{display:block;font-size:11px;font-weight:700;color:#7A5D4E}
+.m-nav{display:flex;flex-direction:column;gap:2px}
+.m-nav button{all:unset;box-sizing:border-box;cursor:pointer;min-height:40px;border-radius:999px;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:13px;font-weight:700;color:#7A5D4E}
+.m-nav button:hover{background:#FDEEF3}
+.m-nav button[aria-selected="true"]{background:#FACBD8;color:#6C4735;font-weight:800}
+.m-nav button:focus-visible{outline:3px solid #D5557E}
+.m-nav svg{flex:0 0 18px}
+.m-nav .p2{margin-left:auto;font-size:10px;font-weight:800;background:#F6D3DF;border-radius:999px;padding:1px 7px}
+.m-imp{margin-top:auto;background:#FDEEF3;border-radius:12px;padding:12px;font-size:12px;color:#7A5D4E;display:flex;flex-direction:column;gap:6px}
+.m-imp b{color:#6C4735;font-size:13px}
+.m-main{flex:1;min-width:0;padding:24px;display:flex;flex-direction:column;gap:18px}
+.m-screen{display:none;flex-direction:column;gap:18px}
+.m-screen.on{display:flex}
+.m-top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.m-top h3{all:unset;display:block;font-size:26px;font-weight:800;line-height:1.2}
+.m-top p{color:#7A5D4E;font-size:13px}
+.m-btn{border-radius:999px;padding:9px 18px;font-size:13px;font-weight:800;border:1px solid #6C4735;background:transparent;color:#6C4735;white-space:nowrap}
+.m-btn.pri{background:#D5557E;border-color:#D5557E;color:#000;box-shadow:4px 4px 16px rgba(213,85,126,.5)}
+.m-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.m-kpi,.m-box{background:#fff;border-radius:14px;box-shadow:4px 4px 20px rgba(0,0,0,.05);padding:16px}
+.m-kpi small{display:block;font-size:12px;font-weight:700;color:#7A5D4E}
+.m-kpi b{display:block;font-size:26px;line-height:1.2;font-weight:800}
+.m-kpi span{font-size:12px;color:#7A5D4E}
+.m-row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.m-box h4{all:unset;display:block;font-size:16px;font-weight:800;margin-bottom:12px}
+.m-bar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:13px}
+.m-bar>span:first-child{width:78px;font-weight:700}
+.m-bar>div{flex:1;height:12px;border-radius:12px;background:#F6D3DF}
+.m-bar>div i{display:block;height:12px;border-radius:12px;background:#6C4735}
+.m-bar>b{width:40px;text-align:right}
+.m-alert{display:flex;gap:10px;align-items:center;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:13px}
+.m-alert.r{background:#FEF3F2}.m-alert.y{background:#FFF7FA}
+.m-alert u{margin-left:auto;font-weight:800;font-size:12px}
+.m-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.m-search{flex:1 1 220px;min-height:40px;border-radius:999px;background:#fff;border:1px solid #EBC3D0;padding:0 16px;display:flex;align-items:center;color:#7A5D4E;font-size:13px}
+.m-chip{border-radius:999px;background:#fff;border:1px solid #EBC3D0;padding:6px 14px;font-size:12px;font-weight:800}
+.m-chip.on{background:#6C4735;color:#FDEEF3;border-color:#6C4735}
+.m-tbl{width:100%;border-collapse:collapse;font-size:13px}
+.m-tbl th{text-align:left;font-size:11px;font-weight:800;color:#7A5D4E;padding:8px 10px;border-bottom:1px solid #F6DCE4}
+.m-tbl td{padding:10px;border-bottom:1px solid #FAE8EE;vertical-align:middle}
+.m-tbl tr:last-child td{border-bottom:0}
+.m-tbl .r{text-align:right}
+.m-pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:800;white-space:nowrap}
+.pl-b{background:#E0EAFF;color:#1849A9}.pl-y{background:#FFF7FA;color:#B54708}.pl-g{background:#ECFDF3;color:#067647}.pl-r{background:#FEF3F2;color:#B42318}
+.m-ck{width:16px;height:16px;border-radius:4px;border:2px solid #6C4735;display:inline-block;vertical-align:middle}
+.m-ck.on{background:#6C4735}
+.m-note{font-size:11px;color:#7A5D4E}
+.m-spark{width:100%;height:auto;display:block}
+.m-trace{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px}
+.m-trace span{background:#FDEEF3;border-radius:8px;padding:5px 9px;font-weight:700}
+.m-trace i{font-style:normal;color:#7A5D4E}
+/* phones for group A */
+.phones{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;padding:24px;background:var(--gold-soft);border-radius:16px}
+.phone{width:310px;max-width:100%;background:#fff;color:#3B261B;border:8px solid #3B261B;border-radius:32px;overflow:hidden;font-family:Urbanist,sans-serif;font-size:13px;line-height:1.45;display:flex;flex-direction:column}
+.ph-top{background:#FACBD8;padding:12px 16px;font-weight:800;display:flex;justify-content:space-between;align-items:center}
+.ph-top small{font-weight:700;color:#7A5D4E}
+.ph-body{padding:14px;display:flex;flex-direction:column;gap:10px;min-height:420px;background:#FFF7FA}
+.bub{max-width:88%;border-radius:16px;padding:9px 13px}
+.bub.u{align-self:flex-end;background:#6C4735;color:#FDEEF3;border-bottom-right-radius:4px}
+.bub.k{align-self:flex-start;background:#fff;border:1px solid #F0D4DE;border-bottom-left-radius:4px}
+.pc{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #F0D4DE;border-radius:12px;padding:8px}
+.pc i{flex:0 0 44px;height:44px;border-radius:8px;background:#F6D3DF;display:block}
+.pc b{display:block;font-size:13px}.pc span{font-size:12px;color:#7A5D4E}
+.wa{align-self:flex-start;border-radius:999px;background:#25D366;color:#063;font-weight:800;padding:9px 16px;font-size:13px}
+.ph-in{border-top:1px solid #F0D4DE;padding:10px 12px;display:flex;gap:8px;background:#fff}
+.ph-in div{flex:1;border:1px solid #F0D4DE;border-radius:999px;padding:7px 14px;color:#9A7F70}
+.ph-in b{background:#D5557E;border-radius:999px;padding:7px 14px;color:#000}
+.cap{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+</style>
+<style>
+.st-app{min-width:900px;min-height:560px;background:#FFF7FA;color:#6C4735;font-family:Urbanist,sans-serif;font-size:14px;line-height:1.45;display:flex;flex-direction:column}
+.st-top{display:flex;align-items:center;gap:18px;background:#fff;padding:12px 24px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.st-logo{font-size:20px;font-weight:800}
+.st-tabs{display:flex;gap:2px;flex:1}
+.st-tabs button{all:unset;box-sizing:border-box;cursor:pointer;min-height:36px;border-radius:999px;display:flex;align-items:center;padding:0 14px;font-size:13px;font-weight:700;color:#7A5D4E}
+.st-tabs button:hover{background:#FDEEF3}
+.st-tabs button[aria-selected="true"]{background:#FACBD8;color:#6C4735;font-weight:800}
+.st-tabs button:focus-visible{outline:3px solid #D5557E}
+.st-cart{font-size:13px;font-weight:800;border:1px solid #6C4735;border-radius:999px;padding:7px 14px}
+.st-main{padding:24px;display:flex;flex-direction:column;gap:18px}
+.st-hero{border-radius:18px;background:linear-gradient(120deg,#FACBD8,#F3B4C7);padding:32px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.st-hero b{font-size:28px;line-height:1.2;font-weight:800;max-width:20ch}
+.st-hero span{max-width:46ch}
+.st-chips{display:flex;gap:8px;flex-wrap:wrap}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.st-card{background:#fff;border-radius:14px;box-shadow:4px 4px 20px rgba(0,0,0,.05);padding:12px;display:flex;flex-direction:column;gap:6px}
+.st-card i{display:block;height:96px;border-radius:10px;background:#F6D3DF}
+.st-card b{font-size:14px}.st-card span{font-size:12px;color:#7A5D4E}
+.st-card em{font-style:normal;font-weight:800}
+.st-card s{color:#7A5D4E;font-weight:600;font-size:12px;margin-left:6px}
+.st-line s{color:#7A5D4E;font-size:12px;margin-left:4px}
+.st-card u{text-decoration:none;align-self:flex-start;border-radius:999px;background:#D5557E;color:#000;font-size:12px;font-weight:800;padding:5px 14px}
+.st-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;align-items:start}
+.st-line{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #FAE8EE}
+.st-line:last-child{border-bottom:0}
+.st-line i{flex:0 0 44px;height:44px;border-radius:8px;background:#F6D3DF}
+.st-line div{flex:1}.st-line small{display:block;color:#7A5D4E;font-size:12px}
+.st-qty{border:1px solid #EBC3D0;border-radius:999px;padding:2px 12px;font-weight:800}
+.st-sum{display:flex;justify-content:space-between;padding:5px 0;font-size:13px}
+.st-sum.t{font-size:16px;font-weight:800;border-top:1px solid #F6DCE4;margin-top:6px;padding-top:10px}
+.st-prog{height:10px;border-radius:10px;background:#F6D3DF;margin:6px 0 4px}
+.st-prog i{display:block;height:10px;border-radius:10px;background:#6C4735;width:94%}
+.st-chat{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.st-chat .phone{width:300px}
+</style>
+<section class="sec" id="mockups">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">06</span><h2>Mockups</h2></div>
+    <div class="prose"><p>Both mockups follow the shared design rules below and are clickable. Use the menu to move between screens. All names, numbers, and dates are sample data that show the look and the kind of content each screen holds. Your group refines the designs in Sprint 1.</p></div>
+
+    <div class="card" style="margin:20px 0 18px;border-top:4px solid var(--gold)"><h4>Design rules for both apps</h4>
+      <p style="margin-bottom:14px">Both apps follow the MamaBear brand palette and fonts, so they look like one product family. Brand identity, logos, and visual assets are in the shared resource folder.</p>
+      <div class="grid3">
+        <div style="display:flex;gap:14px;align-items:center"><span aria-hidden="true" style="flex:0 0 56px;height:56px;border-radius:12px;background:#FACBD8;border:1px solid var(--line)"></span><div><b>Soft pink · #FACBD8</b><p style="font-size:14px;color:var(--muted)">Backgrounds, cards, and highlights</p></div></div>
+        <div style="display:flex;gap:14px;align-items:center"><span aria-hidden="true" style="flex:0 0 56px;height:56px;border-radius:12px;background:#D5557E"></span><div><b>Rose · #D5557E</b><p style="font-size:14px;color:var(--muted)">Primary buttons, active states, and accents</p></div></div>
+        <div style="display:flex;gap:14px;align-items:center"><span aria-hidden="true" style="flex:0 0 56px;height:56px;border-radius:12px;background:#6C4735"></span><div><b>Brown · #6C4735</b><p style="font-size:14px;color:var(--muted)">Text, headings, and icons</p></div></div>
+      </div>
+      <div class="grid2" style="margin-top:18px">
+        <div><p style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;line-height:1.2">Quicksand</p><p style="font-size:14px;color:var(--muted)">Headings, product names, and buttons. Weights 500 to 700.</p></div>
+        <div><p style="font-family:Urbanist,sans-serif;font-size:28px;font-weight:600;line-height:1.2">Urbanist</p><p style="font-size:14px;color:var(--muted)">Body text, forms, tables, and small labels. Weights 400 to 800.</p></div>
+      </div>
+      <ul style="margin-top:14px">
+        <li>Both fonts are free on Google Fonts, so load them from there.</li>
+        <li>Use brown for body text and headings on white or soft pink backgrounds.</li>
+        <li>Put black text on rose buttons, so small text stays easy to read. Rose with white small text is too light.</li>
+        </ul>
+      <div class="grid2" style="margin-top:16px">
+        <div><span class="tag a">Group A · online store</span><ul style="margin-top:8px"><li>Keep the look warm and friendly. Use product photos from the brand assets, with generous white space.</li><li>Use rose for the main shopping actions: add to cart, checkout, and pay. Keep status colors for stock and payment messages only.</li><li>Keep the AI finder in the same palette, with clear answer cards and a visible link to MamaBear's WhatsApp.</li><li>Check contrast and phone-size layouts before every demo, because most shoppers browse on a phone.</li></ul></div>
+        <div><span class="tag b">Group B · Ops Hub</span><ul style="margin-top:8px"><li>Keep screens calm and scannable: brown text on white, soft pink for table headers and selected rows.</li><li>Use rose for the main actions: import, confirm, and export. Keep status colors (success, warning, error) for stock alerts, expiry dates, and order status.</li><li>Keep the AI assistant in the same palette, with a visible confirm button before any change is saved.</li><li>Check contrast and laptop-size layouts before every demo, because staff work mostly on a laptop.</li></ul></div>
+      </div></div>
+    <h3>Group A · MamaBear online store <span class="tag a" style="vertical-align:middle;margin-left:6px">clickable</span></h3>
+    <div class="mkwrap">
+      <div class="frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>store.mamabear.example · sample data</span></div>
+        <div class="frame-body">
+        <div class="st-app" data-mock>
+          <div class="st-top">
+            <div class="st-logo">MamaBear</div>
+            <nav class="st-tabs" role="tablist" aria-label="Store menu">
+              <button role="tab" aria-selected="true" data-s="home">Home</button>
+              <button role="tab" aria-selected="false" data-s="catalog">Catalog</button>
+              <button role="tab" aria-selected="false" data-s="cart">Cart and checkout</button>
+              <button role="tab" aria-selected="false" data-s="ai">AI finder</button>
+              <button role="tab" aria-selected="false" data-s="admin">Admin</button>
+            </nav>
+            <span class="st-cart">Cart (4)</span>
+          </div>
+          <div class="st-main">
+
+            <section class="m-screen on" data-p="home">
+              <div class="st-hero"><b>Everything Mama needs while breastfeeding</b><span>Almond drinks, cereal, tea, cookies, and capsules, made for busy mothers.</span><span class="m-btn pri">Shop now</span></div>
+              <div class="st-chips"><span class="m-chip on">All</span><span class="m-chip">AlmonMix</span><span class="m-chip">ZoyaMix</span><span class="m-chip">Teh Pelancar ASI</span><span class="m-chip">Kukis</span><span class="m-chip">Kapsul ASI Booster</span></div>
+              <div class="st-grid">
+                <div class="st-card"><i></i><b>AlmonMix 6 Sachet</b><span>Almond drink, 7 flavors</span><em>Rp 40,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>ZoyaMix 10 Sachet</b><span>Cereal, chocolate</span><em>Rp 38,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>Teh Pelancar ASI 20 Sachet</b><span>Herbal tea, 2 flavors</span><em>Rp 40,000<s>Rp 65,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>Kukis Almond Oat</b><span>3 flavors</span><em>Rp 54,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="catalog">
+              <div class="m-top"><div><h3>Catalog</h3><p>5 products, 14 variants</p></div><div class="m-tools"><span class="m-chip on">Best selling</span><span class="m-chip">Price low to high</span><span class="m-chip">Newest</span></div></div>
+              <div class="m-tools"><div class="m-search">Search products</div><span class="m-chip">Lactose free</span><span class="m-chip">Fenugreek free</span><span class="m-chip">Less sugar</span></div>
+              <div class="st-grid">
+                <div class="st-card"><i></i><b>AlmonMix 6 Sachet · Cokelat</b><span>Lactose free, BPOM and Halal</span><em>Rp 40,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>ZoyaMix 10 Sachet · Cokelat</b><span>Cereal, source of protein and iron</span><em>Rp 38,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>Teh Pelancar ASI · Strawberry</b><span>20 sachets, natural sweetness</span><em>Rp 40,000<s>Rp 65,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>Kukis Almond Oat · Choco Chip</b><span>Zip pouch, no preservatives</span><em>Rp 54,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>Kukis Almond Oat · Choco Nut</b><span>Less sugar, no cow's milk, no egg</span><em>Rp 40,000<s>Rp 80,000</s></em><u>Add to cart</u></div>
+                <div class="st-card"><i></i><b>ASI Booster 30 Kapsul</b><span>Fenugreek free, BPOM and Halal</span><em>Rp 61,900<s>Rp 100,000</s></em><u>Add to cart</u></div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="cart">
+              <div class="m-top"><div><h3>Cart and checkout</h3><p>4 items from 3 products</p></div></div>
+              <div class="st-cols">
+                <div class="m-box"><h4>Your items</h4>
+                  <div class="st-line"><i></i><div><b>AlmonMix 6 Sachet · Cokelat</b><small>Rp 40,000<s>Rp 80,000</s></small></div><span class="st-qty">2</span><b>Rp 80,000</b></div>
+                  <div class="st-line"><i></i><div><b>Teh Pelancar ASI · Strawberry</b><small>Rp 40,000<s>Rp 65,000</s></small></div><span class="st-qty">1</span><b>Rp 40,000</b></div>
+                  <div class="st-line"><i></i><div><b>Kukis Almond Oat · Choco Chip</b><small>Rp 54,000<s>Rp 80,000</s></small></div><span class="st-qty">1</span><b>Rp 54,000</b></div>
+                  <div class="m-note" style="margin-top:10px">Ship to: Ms. R., Jl. Contoh 12, Sidoarjo</div>
+                </div>
+                <div class="m-box"><h4>Order summary</h4>
+                  <div class="st-prog"><i style="width:50%"></i></div><div class="m-note">Add Rp 176,000 more for free shipping</div>
+                  <div class="st-sum" style="margin-top:10px"><span>Subtotal</span><span>Rp 174,000</span></div>
+                  <div class="st-sum"><span>Promo WELCOME10</span><span>- Rp 17,400</span></div>
+                  <div class="st-sum"><span>Shipping (estimate)</span><span>Rp 15,000</span></div>
+                  <div class="st-sum t"><span>Total</span><span>Rp 171,600</span></div>
+                  <span class="m-btn pri" style="display:block;text-align:center;margin-top:12px">Pay now (sandbox)</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="ai">
+              <div class="m-top"><div><h3>AI product finder</h3><p>One possible form of the feature. Your group chooses its own.</p></div></div>
+              <div class="st-chat">
+                <div class="phone" role="img" aria-label="Sample conversation where the AI finder recommends two products from the catalog">
+                  <div class="ph-top">Shopping assistant<small>MamaBear</small></div>
+                  <div class="ph-body">
+                    <div class="bub u">Looking for a snack for a breastfeeding mom that is lactose free and easy to carry to the office.</div>
+                    <div class="bub k">Here are two options from the catalog:</div>
+                    <div class="pc"><i></i><div><b>AlmonMix 6 Sachet · Cokelat</b><span>Lactose free, one sachet per cup</span></div></div>
+                    <div class="pc"><i></i><div><b>Kukis Almond Oat · Choco Nut</b><span>No cow's milk, no egg, less sugar</span></div></div>
+                    <div class="bub k">Want me to compare ingredients and prices?</div>
+                  </div>
+                  <div class="ph-in"><div>Describe what you need</div><b>Send</b></div>
+                </div>
+                <div class="phone" role="img" aria-label="Sample medical guardrail: a health question is politely handed over to MamaBear's WhatsApp">
+                  <div class="ph-top">Shopping assistant<small>MamaBear</small></div>
+                  <div class="ph-body">
+                    <div class="bub u">I have mastitis. Can the capsule treat it, and how many should I take a day?</div>
+                    <div class="bub k">This is a health question, so it is best handled by a person. The MamaBear team is ready to help you on WhatsApp.</div>
+                    <div class="wa">Chat on MamaBear WhatsApp</div>
+                    <div class="bub k">I can still help you find products by flavor or form if you like.</div>
+                  </div>
+                  <div class="ph-in"><div>Describe what you need</div><b>Send</b></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="admin">
+              <div class="m-top"><div><h3>Admin · Products</h3><p>Manage the catalog, discounts, and orders.</p></div><div class="m-tools"><span class="m-btn">Discount codes</span><span class="m-btn pri">Add product</span></div></div>
+              <div class="m-box" style="padding:8px 8px 4px"><table class="m-tbl">
+                <thead><tr><th>Product</th><th>Category</th><th>Variants</th><th class="r">Price</th><th>Weight</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td><b>AlmonMix 6 Sachet</b></td><td>AlmonMix</td><td>7 flavors</td><td class="r">Rp 40,000</td><td>To add</td><td><span class="m-pill pl-g">Active</span></td></tr>
+                  <tr><td><b>ZoyaMix 10 Sachet</b></td><td>ZoyaMix</td><td>1 flavor</td><td class="r">Rp 38,000</td><td>To add</td><td><span class="m-pill pl-g">Active</span></td></tr>
+                  <tr><td><b>Teh Pelancar ASI 20 Sachet</b></td><td>Teh Pelancar ASI</td><td>2 flavors</td><td class="r">Rp 40,000</td><td>60 g net</td><td><span class="m-pill pl-g">Active</span></td></tr>
+                  <tr><td><b>Kukis Almond Oat</b></td><td>Kukis</td><td>3 flavors</td><td class="r">Rp 40,000 to 54,000</td><td>To add</td><td><span class="m-pill pl-g">Active</span></td></tr>
+                  <tr><td><b>ASI Booster 30 Kapsul</b></td><td>Kapsul ASI Booster</td><td>1 pack size</td><td class="r">Rp 61,900</td><td>To add</td><td><span class="m-pill pl-y">Draft</span></td></tr>
+                </tbody></table></div>
+              <div class="m-note">Orders and order status are managed from the Orders tab of the admin area.</div>
+            </section>
+
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Group B · Ops Hub <span class="tag b" style="vertical-align:middle;margin-left:6px">clickable</span></h3>
+    <div class="mkwrap">
+      <div class="frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>ops.mamabear.example · sample data</span></div>
+        <div class="frame-body">
+        <div class="m-app" data-mock>
+          <aside class="m-side">
+            <div class="m-logo">Ops Hub<small>Internal operations</small></div>
+            <nav class="m-nav" role="tablist" aria-label="Ops Hub menu">
+              <button role="tab" aria-selected="true" data-s="dash"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</button>
+              <button role="tab" aria-selected="false" data-s="order"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h6"/></svg>Order hub</button>
+              <button role="tab" aria-selected="false" data-s="stock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8"/></svg>Stock &amp; warehouse</button>
+              <button role="tab" aria-selected="false" data-s="ai"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>AI assistant</button>
+              <button role="tab" aria-selected="false" data-s="prod"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3M8 3h8"/></svg>Production<span class="p2">Phase 2</span></button>
+              <button role="tab" aria-selected="false" data-s="sales"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg>Sales</button>
+            </nav>
+            <div class="m-imp"><b>Last import</b>7 Dec, 09:15. Shopee and Tokopedia orders are in.<span class="m-btn" style="text-align:center;padding:7px">Import new data</span></div>
+          </aside>
+          <div class="m-main">
+
+            <section class="m-screen on" data-p="dash">
+              <div class="m-top"><div><h3>Operations dashboard</h3><p>Monday, 7 December 2026</p></div><span class="m-btn pri">Import orders</span></div>
+              <div class="m-kpis">
+                <div class="m-kpi"><small>Orders to process</small><b>9</b><span>3 new, 3 processing, 3 packing</span></div>
+                <div class="m-kpi"><small>Sales, last 7 days</small><b>Rp 3.2M</b><span>17 orders, 5 channels</span></div>
+                <div class="m-kpi"><small>Below minimum stock</small><b style="color:#B54708">15</b><span>4 products, 11 materials</span></div>
+                <div class="m-kpi"><small>Expiring soon</small><b style="color:#B42318">4 batches</b><span>Within 60 days</span></div>
+              </div>
+              <div class="m-row2">
+                <div class="m-box"><h4>Orders by channel, last 7 days</h4>
+                  <div class="m-bar"><span>Shopee</span><div><i style="width:100%"></i></div><b>7</b></div>
+                  <div class="m-bar"><span>TikTok Shop</span><div><i style="width:43%"></i></div><b>3</b></div>
+                  <div class="m-bar"><span>Tokopedia</span><div><i style="width:43%"></i></div><b>3</b></div>
+                  <div class="m-bar"><span>WhatsApp</span><div><i style="width:43%"></i></div><b>3</b></div>
+                  <div class="m-bar"><span>In person</span><div><i style="width:14%"></i></div><b>1</b></div>
+                  <div class="m-note">Marketplaces come in through file import, WhatsApp and in-person sales through quick entry.</div>
+                </div>
+                <div class="m-box"><h4>Needs attention</h4>
+                  <div class="m-alert r"><span>Batch <b>B-2412-002</b> (Kukis Cookies &amp; Cream) expires on 30 Dec</span><u>Open</u></div>
+                  <div class="m-alert y"><span><b>Katuk leaf extract</b>: 6 kg left, minimum 20 kg</span><u>Open</u></div>
+                  <div class="m-alert y"><span><b>3 orders</b> in packing since 5 Dec, no tracking number yet</span><u>Open</u></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="order">
+              <div class="m-top"><div><h3>Order hub</h3><p>All orders from every channel in one list.</p></div><div class="m-tools"><span class="m-btn">Import order file</span><span class="m-btn pri">Print labels (3)</span></div></div>
+              <div class="m-tools"><div class="m-search">Search order number or customer</div><span class="m-chip on">All 30</span><span class="m-chip">New 3</span><span class="m-chip">Processing 3</span><span class="m-chip">Packing 3</span><span class="m-chip">Shipped 4</span></div>
+              <div class="m-box" style="padding:8px 8px 4px"><table class="m-tbl">
+                <thead><tr><th></th><th>Order</th><th>Channel</th><th>Customer</th><th>Product</th><th class="r">Total</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td><i class="m-ck on"></i></td><td><b>ORD-029</b></td><td>Shopee</td><td>Customer 029</td><td>Kookie Bites ChocoNut × 1</td><td class="r">Rp 52,000</td><td><span class="m-pill pl-b">New</span></td></tr>
+                  <tr><td><i class="m-ck on"></i></td><td><b>ORD-028</b></td><td>Shopee</td><td>Customer 028</td><td>AlmonMix 6 Box Monthly Pack × 1</td><td class="r">Rp 295,000</td><td><span class="m-pill pl-b">New</span></td></tr>
+                  <tr><td><i class="m-ck on"></i></td><td><b>ORD-027</b></td><td>TikTok Shop</td><td>Customer 027</td><td>AlmonMix Bundling 3 Box + 1 more</td><td class="r">Rp 188,000</td><td><span class="m-pill pl-b">New</span></td></tr>
+                  <tr><td><i class="m-ck"></i></td><td><b>ORD-025</b></td><td>WhatsApp</td><td>Customer 025</td><td>ASI Booster 30 Capsules × 1</td><td class="r">Rp 72,000</td><td><span class="m-pill pl-y">Processing</span></td></tr>
+                  <tr><td><i class="m-ck"></i></td><td><b>ORD-021</b></td><td>Tokopedia</td><td>Customer 021</td><td>Teh Pelancar ASI Blueberry + 1 more</td><td class="r">Rp 205,000</td><td><span class="m-pill pl-y">Packing</span></td></tr>
+                  <tr><td><i class="m-ck"></i></td><td><b>ORD-019</b></td><td>Shopee</td><td>Customer 019</td><td>AlmonMix Cokelat × 3</td><td class="r">Rp 168,000</td><td><span class="m-pill pl-g">Shipped</span></td></tr>
+                </tbody></table></div>
+              <div class="m-note">3 orders selected. Source: marketplace file import and quick entry.</div>
+            </section>
+
+            <section class="m-screen" data-p="stock">
+              <div class="m-top"><div><h3>Stock &amp; warehouse</h3><p>Finished goods, raw materials, and packaging per batch.</p></div><div class="m-tools"><span class="m-btn">Record stock-take</span><span class="m-btn pri">Add stock in</span></div></div>
+              <div class="m-kpis">
+                <div class="m-kpi"><small>Item types</small><b>39</b><span>19 products, 20 materials</span></div>
+                <div class="m-kpi"><small>Below minimum</small><b style="color:#B54708">15</b><span>Need reordering</span></div>
+                <div class="m-kpi"><small>Expiring soon</small><b style="color:#B42318">4 batches</b><span>Within 60 days</span></div>
+                <div class="m-kpi"><small>Last stock-take</small><b>1 Dec</b><span>4 items differed</span></div>
+              </div>
+              <div class="m-box" style="padding:8px 8px 4px"><table class="m-tbl">
+                <thead><tr><th>Item</th><th>Type</th><th class="r">Stock</th><th class="r">Minimum</th><th>Batch</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Flavor vanilla</b></td><td>Raw material</td><td class="r">0 kg</td><td class="r">5 kg</td><td>-</td><td><span class="m-pill pl-y">Below minimum</span></td></tr>
+                  <tr><td><b>Katuk leaf extract</b></td><td>Raw material</td><td class="r">6 kg</td><td class="r">20 kg</td><td>-</td><td><span class="m-pill pl-y">Below minimum</span></td></tr>
+                  <tr><td><b>Outer tea box</b></td><td>Packaging</td><td class="r">500 box</td><td class="r">3,000 box</td><td>-</td><td><span class="m-pill pl-y">Below minimum</span></td></tr>
+                  <tr><td><b>AlmonMix Cokelat</b></td><td>Finished good</td><td class="r">35 box</td><td class="r">50 box</td><td>B-2606-001</td><td><span class="m-pill pl-y">Below minimum</span></td></tr>
+                  <tr><td><b>Kukis Cookies &amp; Cream</b></td><td>Finished good</td><td class="r">30 pcs</td><td class="r">20 pcs</td><td>B-2412-002 · exp. 30 Dec</td><td><span class="m-pill pl-r">Expiring soon</span></td></tr>
+                  <tr><td><b>ZoyaMix Bundling 3 Box</b></td><td>Finished good</td><td class="r">18 pack</td><td class="r">10 pack</td><td>B-2605-001 · exp. 2 Jan</td><td><span class="m-pill pl-r">Expiring soon</span></td></tr>
+                  <tr><td><b>AlmonMix Vanilla</b></td><td>Finished good</td><td class="r">355 box</td><td class="r">20 box</td><td>B-2510-005</td><td><span class="m-pill pl-g">OK</span></td></tr>
+                </tbody></table></div>
+            </section>
+
+            <section class="m-screen" data-p="ai">
+              <div class="m-top"><div><h3>AI assistant</h3><p>One possible form of the feature. Your group chooses its own.</p></div></div>
+              <div class="st-chat">
+                <div class="phone" role="img" aria-label="Sample conversation where the assistant lists batches that expire within 60 days">
+                  <div class="ph-top">Ops assistant<small>Mamabear Ops Hub</small></div>
+                  <div class="ph-body">
+                    <div class="bub u">Which products expire in the next 60 days?</div>
+                    <div class="bub k">Four batches expire within 60 days. The three nearest:</div>
+                    <div class="pc"><i></i><div><b>Kukis Cookies &amp; Cream · B-2412-002</b><span>30 pcs, expires 30 Dec 2026</span></div></div>
+                    <div class="pc"><i></i><div><b>ZoyaMix Bundling 3 Box · B-2605-001</b><span>18 packs, expires 2 Jan 2027</span></div></div>
+                    <div class="pc"><i></i><div><b>AlmonMix 6 Box Monthly Pack · B-2501-002</b><span>12 packs, expires 10 Jan 2027</span></div></div>
+                    <div class="bub k">Want me to add them to today's attention list?</div>
+                  </div>
+                  <div class="ph-in"><div>Ask about orders or stock</div><b>Send</b></div>
+                </div>
+                <div class="phone" role="img" aria-label="Sample conversation where the assistant drafts an order from a WhatsApp message and waits for staff confirmation">
+                  <div class="ph-top">Ops assistant<small>Mamabear Ops Hub</small></div>
+                  <div class="ph-body">
+                    <div class="bub u">Customer on WhatsApp: "Kak, mau pesan 2 AlmonMix cokelat sama 1 Teh Pelancar strawberry, kirim ke Sidoarjo ya"</div>
+                    <div class="bub k">I read this as a draft order. Please check it before it is saved:</div>
+                    <div class="pc"><i></i><div><b>2 × AlmonMix Varian Cokelat</b><span>Rp 100,000</span></div></div>
+                    <div class="pc"><i></i><div><b>1 × Teh Pelancar ASI Strawberry</b><span>Rp 45,000</span></div></div>
+                    <div class="bub k">Street address still needed. Nothing changes until you confirm.</div>
+                    <div class="wa" style="background:#D5557E;color:#000">Confirm draft order</div>
+                  </div>
+                  <div class="ph-in"><div>Ask about orders or stock</div><b>Send</b></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="prod">
+              <div class="m-top"><div><h3>Production &amp; batches</h3><p>Phase 2. Batch records, QC checks, and tracing.</p></div><span class="m-btn pri">New batch</span></div>
+              <div class="m-row2">
+                <div class="m-box" style="padding:8px 8px 4px"><table class="m-tbl">
+                  <thead><tr><th>Batch</th><th>Product</th><th>Produced</th><th>QC</th></tr></thead>
+                  <tbody>
+                    <tr><td><b>B-2611-003</b></td><td>AlmonMix Coffee Latte</td><td>10 Nov</td><td><span class="m-pill pl-g">Passed</span></td></tr>
+                    <tr><td><b>B-2611-002</b></td><td>ASI Booster 60 Capsules</td><td>2 Nov</td><td><span class="m-pill pl-g">Passed</span></td></tr>
+                    <tr><td><b>B-2606-002</b></td><td>AlmonMix Bundling 3 Box</td><td>10 Jun</td><td><span class="m-pill pl-g">Passed</span></td></tr>
+                    <tr><td><b>B-2605-003</b></td><td>AlmonMix Hazelnut</td><td>15 May</td><td><span class="m-pill pl-r">On hold</span></td></tr>
+                  </tbody></table></div>
+                <div class="m-box"><h4>QC checks · B-2611-003</h4>
+                  <div class="m-bar" style="margin:6px 0"><i class="m-ck on"></i><span style="width:auto;flex:1">Packaging sealed and label readable</span></div>
+                  <div class="m-bar" style="margin:6px 0"><i class="m-ck on"></i><span style="width:auto;flex:1">Net weight meets standard</span></div>
+                  <div class="m-bar" style="margin:6px 0"><i class="m-ck on"></i><span style="width:auto;flex:1">Production and expiry dates printed</span></div>
+                  <h4 style="margin-top:16px">Trace batch</h4>
+                  <div class="m-trace"><span>Almond · Supplier A</span><i>→</i><span>B-2611-003</span><i>→</i><span>Orders shipped</span></div>
+                  <div class="m-note" style="margin-top:8px">If there is a complaint, see which materials were used and which orders this batch was shipped to.</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="m-screen" data-p="sales">
+              <div class="m-top"><div><h3>Sales &amp; margin</h3><p>Last 7 days, 1 to 7 December 2026. Cancelled orders are excluded.</p></div><span class="m-btn">Export report</span></div>
+              <div class="m-row2">
+                <div class="m-box"><h4>Daily sales (Rp million)</h4>
+                  <svg class="m-spark" viewBox="0 0 520 190" role="img" aria-label="Daily sales 1 to 7 December, highest 1.12 million on 6 December">
+                    <g stroke="#F6DCE4" stroke-width="1"><path d="M40 20H500M40 85H500M40 150H500"/></g>
+                    <g font-size="11" fill="#7A5D4E" font-family="Urbanist,sans-serif"><text x="4" y="24">1.2</text><text x="4" y="89">0.6</text><text x="12" y="154">0</text>
+                    <text x="26" y="176">Tue</text><text x="99" y="176">Wed</text><text x="172" y="176">Thu</text><text x="245" y="176">Fri</text><text x="318" y="176">Sat</text><text x="391" y="176">Sun</text><text x="464" y="176">Mon</text></g>
+                    <path d="M40 97.2L113 115.6L186 110.8L259 94.1L332 109.7L405 28.6L478 144.4V150H40Z" fill="#D5557E" opacity=".25"/>
+                    <path d="M40 97.2L113 115.6L186 110.8L259 94.1L332 109.7L405 28.6L478 144.4" fill="none" stroke="#6C4735" stroke-width="2.5" stroke-linejoin="round"/>
+                    <circle cx="405" cy="28.6" r="5" fill="#6C4735"/><text x="383" y="18" font-size="12" font-weight="800" fill="#6C4735" font-family="Urbanist,sans-serif">1.12</text>
+                    <circle cx="478" cy="144.4" r="4" fill="#6C4735"/><text x="460" y="135" font-size="12" font-weight="800" fill="#6C4735" font-family="Urbanist,sans-serif">0.05</text>
+                  </svg>
+                </div>
+                <div class="m-box"><h4>Sales by channel</h4>
+                  <div class="m-bar"><span>Shopee</span><div><i style="width:50%"></i></div><b>50.0%</b></div>
+                  <div class="m-bar"><span>Tokopedia</span><div><i style="width:18.9%"></i></div><b>18.9%</b></div>
+                  <div class="m-bar"><span>WhatsApp</span><div><i style="width:15.6%"></i></div><b>15.6%</b></div>
+                  <div class="m-bar"><span>TikTok Shop</span><div><i style="width:12.7%"></i></div><b>12.7%</b></div>
+                  <div class="m-bar"><span>In person</span><div><i style="width:2.8%"></i></div><b>2.8%</b></div>
+                </div>
+              </div>
+              <div class="m-box" style="padding:8px 8px 4px"><table class="m-tbl">
+                <thead><tr><th>Product (top 5 by sales)</th><th class="r">Units sold</th><th class="r">Sales</th><th class="r">Margin</th></tr></thead>
+                <tbody>
+                  <tr><td><b>AlmonMix Bundling 3 Box Cokelat</b></td><td class="r">3</td><td class="r">Rp 390,000</td><td class="r">58%</td></tr>
+                  <tr><td><b>Kookie Bites ChocoNut</b></td><td class="r">9</td><td class="r">Rp 360,000</td><td class="r">50%</td></tr>
+                  <tr><td><b>Kasih Mama Gift Package</b></td><td class="r">2</td><td class="r">Rp 340,000</td><td class="r">53%</td></tr>
+                  <tr><td><b>AlmonMix Varian Cokelat</b></td><td class="r">6</td><td class="r">Rp 300,000</td><td class="r">60%</td></tr>
+                  <tr><td><b>AlmonMix 6 Box Monthly Pack</b></td><td class="r">1</td><td class="r">Rp 280,000</td><td class="r">59%</td></tr>
+                </tbody></table></div>
+              <div class="m-note">Margin is calculated from each product's selling price and cost price (HPP).</div>
+            </section>
+
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="sec" id="standards">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">07</span><h2>Standards</h2></div>
+    <div class="grid2">
+      <div class="card"><h4>Quality</h4>
+        <ul>
+          <li>Every code change passes mentor code review before merging.</li>
+          <li>Core logic has automated tests. Tests stay honest: fix the code, and keep the tests that describe the expected behavior.</li>
+          <li>One commit per fix or part, with a clear message.</li>
+          <li>Every sprint closes with a demo to the product owner and a record of decisions.</li>
+        </ul></div>
+      <div class="card"><h4>Security</h4>
+        <ul>
+          <li>API keys, database credentials, and secrets stay in environment variables, outside code and commits.</li>
+          <li>Required environment variables are listed in <code>.env.example</code> with placeholder values.</li>
+          <li>Deploy to managed hosting with environment variables set in the platform.</li>
+          <li>Role-based access and scheduled database backups in both apps.</li>
+        </ul></div>
+      <div class="card"><h4>Data and privacy</h4>
+        <ul>
+          <li>Orders and shopper accounts include names, addresses, and phone numbers, which count as personal data under Indonesia's Personal Data Protection Law.</li>
+          <li>During development, use sample or anonymized data. Real data is accessed only by the mentor and Mamabear representatives.</li>
+          <li>An NDA is signed before the program starts.</li>
+          <li>Both apps keep to commercial and operational data, and the AI features stay with product and operations guidance.</li>
+        </ul></div>
+      <div class="card"><h4>Working with code</h4>
+        <ul>
+          <li>Each group works in a new repository.</li>
+          <li>The mentor confirms the technology stack in week 1.</li>
+          <li>Each group organizes its own work, keeps its own backlog, and shows progress at the daily standup.</li>
+        </ul></div>
+    </div>
+
+    <p style="font-size:14px;color:var(--muted);margin-top:8px">Working rhythm: daily standup in chat, written progress report each week, joint demo every two weeks.</p>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="sec" id="risks">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">08</span><h2>Discovery questions</h2></div>
+    <h3>Questions to answer in week 1</h3>
+    <div class="grid2">
+      <div class="card" style="border-top:4px solid var(--a)"><span class="tag a">Group A</span>
+        <ul>
+          <li>How do shoppers find and buy products today?</li>
+          <li>Which products, categories, and variants go live first?</li>
+          <li>Which couriers and shipping rules apply, and how is shipping cost calculated?</li>
+          <li>Which payment methods are needed, and who holds the payment account?</li>
+          <li>What is MamaBear's WhatsApp number for medical escalation, and who answers it?</li>
+          <li>Who is the product owner?</li>
+        </ul></div>
+      <div class="card" style="border-top:4px solid var(--b)"><span class="tag b">Group B</span>
+        <ul>
+          <li>How are orders and stock recorded today (spreadsheet, accounting app, or something else)?</li>
+          <li>How many products, sales channels, and staff will use Ops Hub?</li>
+          <li>Which work is the most time-consuming or most error-prone, to set module priorities?</li>
+          <li>Which marketplace export file formats are in use?</li>
+          <li>Which questions would staff most like to ask an AI assistant about orders and stock?</li>
+          <li>Are the cost prices (HPP) in the dataset current, and who keeps them up to date?</li>
+          <li>Who is the product owner?</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="sec" id="next">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">09</span><h2>Before week 1</h2></div>
+    <ol class="prose" style="padding-left:22px;margin:0">
+      <li>Confirm your group with your mentor, and read the brief for your group.</li>
+      <li>Sign the NDA.</li>
+      <li>Set up your accounts and tools: a code repository, a hosting account, and an OpenRouter key.</li>
+      <li>Join your group's chat, where the daily standup happens.</li>
+      <li>Explore the <a href="https://drive.google.com/drive/u/0/folders/1CNB_KiPOQpEzu1kGCnJukyH51hY7GcJW">Mamabear resource folder</a> for brand identity, visual assets, the product catalog, and datasets.</li>
+      <li>Prepare questions for the week 1 discovery meeting with Mamabear.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer style="border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)">
+  <div class="wrap">RevoU × Mamabear Indonesia virtual internship brief. Names, numbers, and dates in the mockups are sample data.</div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('[data-mock]').forEach(function(app){
+    var tabs=app.querySelectorAll('[data-s]'),screens=app.querySelectorAll('[data-p]');
+    function show(id){
+      tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.s===id?'true':'false')});
+      screens.forEach(function(s){s.classList.toggle('on',s.dataset.p===id)});
+    }
+    tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.s)})});
+  });
+})();
+</script>
+<style>
+/* Reading experience: progress bar, active nav, reveal, stacked tables on phones, back to top. */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--gold);z-index:30;pointer-events:none}
+.topnav{background:rgba(255,247,250,.92);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px)}
+.topnav nav a{transition:background .2s,color .2s}
+.topnav nav a.on{background:var(--gold-soft);color:var(--ink)}
+.topnav .wrap{position:relative}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#FFF7FA 0%,#FDE4EC 55%,#FACBD8 130%)}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(213,85,126,.22),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .eyebrow{display:inline-block;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 14px}
+.fact{transition:transform .2s,box-shadow .2s}
+.fact:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(108,71,53,.12)}
+.card{transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 10px 26px rgba(108,71,53,.10);border-color:var(--gold-soft)}
+.sec-no{background:var(--gold-soft);color:var(--brown);border-color:var(--gold-soft)}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+.totop{position:fixed;right:16px;bottom:16px;z-index:20;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--brown);font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px rgba(108,71,53,.18);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.scrollhint{display:none;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 6px}
+
+@media (max-width:860px){
+  .sec{padding:36px 0}
+  .hero{padding:40px 0 28px}
+  .hero .lead{font-size:17px}
+  .sec h3{font-size:19px}
+  .topnav .wrap{gap:12px}
+  .topnav nav{mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .brand{display:none}
+  .hero .eyebrow{border-radius:14px;font-size:12px}
+  .topnav .wrap{height:48px}
+  .facts{grid-template-columns:1fr 1fr;gap:10px}
+  .fact{padding:14px}
+  .fact b{font-size:26px}
+  .card{padding:18px;border-radius:14px}
+  .sec-head{gap:10px;margin-bottom:18px}
+  .callout{padding:12px 14px}
+  .scrollhint{display:block}
+  .tablewrap.stack{overflow:visible;border:0;background:transparent}
+  .tablewrap.stack table.t{min-width:0;display:block}
+  .tablewrap.stack table.t thead{display:none}
+  .tablewrap.stack table.t tbody{display:flex;flex-direction:column;gap:12px}
+  .tablewrap.stack table.t tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 14px 8px}
+  .tablewrap.stack table.t td{display:block;border:0;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .tablewrap.stack table.t td:last-child{border-bottom:0}
+  .tablewrap.stack table.t td:first-child{font-weight:800;color:var(--brown);font-size:16px;padding-top:10px}
+  .tablewrap.stack table.t td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .totop{right:12px;bottom:12px}
+}
+</style>
+<script>
+(function(){
+  var d=document,root=d.documentElement;root.classList.add('js');
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');d.body.appendChild(bar);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Back to top');top.textContent='\u2191';d.body.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  function onScroll(){
+    var h=root.scrollHeight-window.innerHeight,y=window.scrollY||0;
+    bar.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';
+    top.classList.toggle('show',y>700);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  /* stacked tables on phones */
+  d.querySelectorAll('.tablewrap').forEach(function(w){
+    var t=w.querySelector('table.t');if(!t)return;
+    var hs=[].map.call(t.querySelectorAll('thead th'),function(h){return h.textContent.trim()});
+    if(!hs.length)return;
+    t.querySelectorAll('tbody tr').forEach(function(r){var col=0;[].forEach.call(r.children,function(c){var sp=c.colSpan||1;c.setAttribute('data-label',hs.slice(col,col+sp).join(' and '));col+=sp})});
+    w.classList.add('stack');
+  });
+  /* swipe hint for wide gantt and tables that stay scrollable */
+  d.querySelectorAll('.tablewrap:not(.stack), .gantt').forEach(function(w){
+    var hint=d.createElement('p');hint.className='scrollhint';hint.textContent='Swipe sideways to see more \u2192';w.parentNode.insertBefore(hint,w);
+  });
+  /* active section in nav */
+  var links=[].slice.call(d.querySelectorAll('.topnav nav a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var ids=Object.keys(map).map(function(i){return d.getElementById(i)}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        links.forEach(function(a){a.classList.remove('on')});
+        var a=map[e.target.id];if(a){a.classList.add('on');
+          var nav=a.parentNode;if(nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-nav.clientWidth/3,behavior:'smooth'})}}
+      });
+    },{rootMargin:'-20% 0px -70% 0px'});
+    ids.forEach(function(s){io.observe(s)});
+    /* reveal on scroll */
+    var rv=[].slice.call(d.querySelectorAll('.sec-head,.card,.callout,.fact,.tablewrap,.gantt'));
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+    rv.forEach(function(el){el.classList.add('rv');ro.observe(el)});
+    setTimeout(function(){rv.forEach(function(el){el.classList.add('in')})},4000);
+  }
+})();
+</script>
+</body>
+</html>
